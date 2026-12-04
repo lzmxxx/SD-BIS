@@ -1,0 +1,7 @@
+# Minimal runtime dependencies for SD-BIS white-box execution and verification
+# Verified on Windows 10 (Python 3.9.23, Intel Core i5-12400)
+# Note: vitaldb==1.7.2 is also vendored offline under ../../../vendor/vitaldb-wheel/
+numpy==2.0.2
+scipy==1.13.1
+vitaldb==1.7.2
+psutil==7.1.3

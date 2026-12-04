@@ -1,0 +1,169 @@
+{
+  "pipeline_version": "openibis_vista_reconstruct_e20_locked_v1",
+  "locked_utc": "2026-11-13T13:41:35Z",
+  "schema_version": "vista_reconstruct_v1_cols74",
+  "calibration_provenance": {
+    "train_cases": 658,
+    "validation_cases": 141,
+    "blind_cohort_target_subjects": 300,
+    "blind_cohort_seed": 20261113,
+    "zero_deep_learning_or_gbdt": true
+  },
+  "ingest": {
+    "macro_gap_s": 0.25,
+    "max_asof_s": 1.5,
+    "max_near_s": 0.6,
+    "warmup_s": 120.0,
+    "required_vital_tracks": [
+      "BIS/EEG1_WAV",
+      "BIS/EEG2_WAV",
+      "BIS/BIS",
+      "BIS/SQI",
+      "BIS/SR",
+      "BIS/EMG",
+      "BIS/SEF",
+      "BIS/TOTPOW"
+    ]
+  },
+  "openbsr_fsm": {
+    "hold_isoelectric": true,
+    "max_hold_epochs": 240
+  },
+  "dual_channel_hysteresis": {
+    "margin": 10.0,
+    "dwell_epochs": 10,
+    "primary_preferring": true,
+    "ch1_ok_floor": 70.0,
+    "return_margin": 5.0,
+    "ch1_consensus_weight_boost": 1.15,
+    "use_adaptive_regime_e23b": true,
+    "k_gw_conflict": 9.999999999999998,
+    "ch2_c2_light": 1.0265853235572941
+  },
+  "quality_rule_base": {
+    "dead_std_min_uv": 0.001,
+    "flat_noise_std_uv": 1.8,
+    "flat_noise_lf_max": 0.25,
+    "repeat_frac_max": 0.8,
+    "raw_dc_abs_max_uv": 1500.0,
+    "ptp_max_uv": 500.0,
+    "absdiff_p99_max_uv": 75.0,
+    "hf_47_63_hard_max": 0.3,
+    "line50_60_hard_max": 0.25,
+    "lf_drift_ptp_uv": 150.0,
+    "lf_drift_frac_max": 0.9,
+    "lf_low_ramp": [
+      0.28,
+      0.1,
+      45.0
+    ],
+    "spec_ent_ramp": [
+      0.74,
+      0.86,
+      55.0
+    ],
+    "hf_ramp": [
+      0.06,
+      0.25,
+      45.0
+    ],
+    "line_ramp": [
+      0.04,
+      0.2,
+      40.0
+    ],
+    "spike_ramp": [
+      22.0,
+      65.0,
+      45.0
+    ],
+    "ptp_ramp": [
+      180.0,
+      450.0,
+      40.0
+    ],
+    "kurt_ramp": [
+      10.0,
+      30.0,
+      20.0
+    ],
+    "use_dual_corr": false,
+    "corr_ramp": [
+      0.45,
+      0.15,
+      40.0
+    ],
+    "corr_min_std_uv": 3.5,
+    "sqi_smooth_mode": "ema",
+    "sqi_window_sec": 15.0,
+    "gate_enter": 75.0,
+    "gate_exit": 65.0,
+    "warmup_sec": 15.0
+  },
+  "quality_operating_points": {
+    "Rule1ch_Bal(70/60)": {
+      "gate_enter": 70.0,
+      "gate_exit": 60.0,
+      "use_dual_corr": false
+    },
+    "Rule2ch_Bal(70/60)": {
+      "gate_enter": 70.0,
+      "gate_exit": 60.0,
+      "use_dual_corr": true
+    },
+    "Rule2ch_High(90/82)": {
+      "gate_enter": 90.0,
+      "gate_exit": 82.0,
+      "use_dual_corr": true
+    }
+  },
+  "e14_constants": {
+    "sed_eo": 107.99999999999999,
+    "sed_emax": 61.04338480246624,
+    "sed_x50": -10.01163319029106,
+    "sed_xwidth": 11.498977252072965,
+    "gen_y_m60": -29.371603855798504,
+    "gen_y_m30": 41.1248140290018,
+    "gen_right_emax": 49.23980353096207,
+    "gen_right_x50": -25.866175110298702,
+    "gen_right_xwidth": 1.8473445243328221,
+    "gen_split_c2": -30.0,
+    "k_emg_c1": 0.15000000000000002,
+    "k_emg_c2": 0.05637091498950773,
+    "tau_emg_db": -10.499999999999998,
+    "emg_excess_cap_db": 25.0,
+    "bsr_c2_drop": 7.9999,
+    "bsr_c2_scale": 1.5325218496050361,
+    "bsr_gamma": 0.9444454569693054,
+    "bsr_slope": 0.5624601136363477,
+    "gw_gate_temp": 6.751432694782708,
+    "ch2_dc1": 0.9464263916015625,
+    "ch2_dc2": 1.4319610595703125,
+    "ch2_dc3": -0.24355792999267578,
+    "ema_tau_sec": 2.5,
+    "k_c3_gen": -0.15652459039503058,
+    "c3_gen_ref": 7.622478486528509,
+    "k_c1_gen": 0.46745111907305126,
+    "c1_gen_ref": -22.4812716725917,
+    "ch2_c2_light": 1.0265853235572941,
+    "k_gw_conflict": 9.999999999999998
+  },
+  "version": "v2_e23b_e24_e25",
+  "openbsr_e24": {
+    "hf_fp_c2_thresh_db": -13.5,
+    "hf_fp_c3_max_db": 1.0,
+    "unilateral_fp_bsr_max_pct": 2.5,
+    "unilateral_fp_c2_thresh_db": -16.5,
+    "unilateral_other_std_min_uv": 10.0,
+    "fast_onset_tau_sec": 20.0,
+    "fast_onset_blend_weight": 0.06,
+    "fast_onset_bsr_cap_pct": 12.0
+  },
+  "four_state_sqi": {
+    "max_hold_sec": 10.0,
+    "off_persist_sec": 15.0,
+    "crossfade_tau_sec": 3.0,
+    "c3_light_thresh": 6.0,
+    "c3_light_span": 3.0
+  }
+}

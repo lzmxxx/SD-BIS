@@ -1,0 +1,142 @@
+{
+  "pipeline_version": "openibis_vista_reconstruct_e20_locked_v1",
+  "locked_utc": "2026-11-13T13:41:35Z",
+  "schema_version": "vista_reconstruct_v1_cols74",
+  "calibration_provenance": {
+    "train_cases": 658,
+    "validation_cases": 141,
+    "blind_cohort_target_subjects": 300,
+    "blind_cohort_seed": 20261113,
+    "zero_deep_learning_or_gbdt": true
+  },
+  "ingest": {
+    "macro_gap_s": 0.25,
+    "max_asof_s": 1.5,
+    "max_near_s": 0.6,
+    "warmup_s": 120.0,
+    "required_vital_tracks": [
+      "BIS/EEG1_WAV",
+      "BIS/EEG2_WAV",
+      "BIS/BIS",
+      "BIS/SQI",
+      "BIS/SR",
+      "BIS/EMG",
+      "BIS/SEF",
+      "BIS/TOTPOW"
+    ]
+  },
+  "openbsr_fsm": {
+    "hold_isoelectric": true,
+    "max_hold_epochs": 240
+  },
+  "dual_channel_hysteresis": {
+    "margin": 10.0,
+    "dwell_epochs": 10,
+    "primary_preferring": true,
+    "ch1_ok_floor": 70.0,
+    "return_margin": 5.0,
+    "ch1_consensus_weight_boost": 1.15
+  },
+  "quality_rule_base": {
+    "dead_std_min_uv": 0.001,
+    "flat_noise_std_uv": 1.8,
+    "flat_noise_lf_max": 0.25,
+    "repeat_frac_max": 0.8,
+    "raw_dc_abs_max_uv": 1500.0,
+    "ptp_max_uv": 500.0,
+    "absdiff_p99_max_uv": 75.0,
+    "hf_47_63_hard_max": 0.3,
+    "line50_60_hard_max": 0.25,
+    "lf_drift_ptp_uv": 150.0,
+    "lf_drift_frac_max": 0.9,
+    "lf_low_ramp": [
+      0.28,
+      0.1,
+      45.0
+    ],
+    "spec_ent_ramp": [
+      0.74,
+      0.86,
+      55.0
+    ],
+    "hf_ramp": [
+      0.06,
+      0.25,
+      45.0
+    ],
+    "line_ramp": [
+      0.04,
+      0.2,
+      40.0
+    ],
+    "spike_ramp": [
+      22.0,
+      65.0,
+      45.0
+    ],
+    "ptp_ramp": [
+      180.0,
+      450.0,
+      40.0
+    ],
+    "kurt_ramp": [
+      10.0,
+      30.0,
+      20.0
+    ],
+    "use_dual_corr": false,
+    "corr_ramp": [
+      0.45,
+      0.15,
+      40.0
+    ],
+    "corr_min_std_uv": 3.5,
+    "sqi_smooth_mode": "ema",
+    "sqi_window_sec": 15.0,
+    "gate_enter": 75.0,
+    "gate_exit": 65.0,
+    "warmup_sec": 15.0
+  },
+  "quality_operating_points": {
+    "Rule1ch_Bal(70/60)": {
+      "gate_enter": 70.0,
+      "gate_exit": 60.0,
+      "use_dual_corr": false
+    },
+    "Rule2ch_Bal(70/60)": {
+      "gate_enter": 70.0,
+      "gate_exit": 60.0,
+      "use_dual_corr": true
+    },
+    "Rule2ch_High(90/82)": {
+      "gate_enter": 90.0,
+      "gate_exit": 82.0,
+      "use_dual_corr": true
+    }
+  },
+  "e14_constants": {
+    "sed_eo": 95.93541753418594,
+    "sed_emax": 32.00000000436594,
+    "sed_x50": -10.000000164034422,
+    "sed_xwidth": 5.692091400271444,
+    "gen_y_m60": -16.21462107729205,
+    "gen_y_m30": 41.836883059963625,
+    "gen_right_emax": 54.80417105558765,
+    "gen_right_x50": -25.072596484025535,
+    "gen_right_xwidth": 3.427559343049065,
+    "gen_split_c2": -30.0,
+    "k_emg_c1": 0.27575993488612743,
+    "k_emg_c2": 1.7009748364501918e-17,
+    "tau_emg_db": -9.999999999999877,
+    "emg_excess_cap_db": 25.0,
+    "bsr_c2_drop": 7.999999999999999,
+    "bsr_c2_scale": 1.5324218496050364,
+    "bsr_gamma": 0.9443454569693055,
+    "bsr_slope": 0.5625601136363476,
+    "gw_gate_temp": 1.5,
+    "ch2_dc1": 0.9464263916015625,
+    "ch2_dc2": 1.4319610595703125,
+    "ch2_dc3": -0.24355792999267578,
+    "ema_tau_sec": 3.0
+  }
+}

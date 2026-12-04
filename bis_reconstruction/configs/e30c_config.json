@@ -1,0 +1,54 @@
+{
+  "stage": "E30-C",
+  "status": "candidate_locked_pending_user_confirmation_for_E30D",
+  "policy_name": "E30C_B5_D2_Balanced",
+  "sqi_variant": "B5_Proposed_E30B",
+  "b5_config_ref": "bis_reconstruction/configs/e30b_config.json",
+  "frozen_bis_core_refs": {
+    "e11_config": "bis_reconstruction/configs/e11_config.json",
+    "e28_config": "bis_reconstruction/configs/e28_config.json",
+    "locked_pipeline_v2": "bis_reconstruction/configs/locked_pipeline_v2.json"
+  },
+  "invariants": {
+    "single_channel_isolation": true,
+    "bitwise_channel_swap_symmetry": true,
+    "hard_gating_zero_numerical_blending": true,
+    "bis_core_modified": false,
+    "val_and_blind_touched": false,
+    "calibration_split": "train_658_only"
+  },
+  "selection": {
+    "mode": "primary_fallback",
+    "output_basis": "raw",
+    "sqi_switch_margin": 0.0,
+    "dwell_enter_epochs": 1,
+    "dwell_exit_epochs": 1,
+    "primary_channel": 1,
+    "confirm_fail_epochs": 2,
+    "confirm_soft_epochs": 6,
+    "recover_dwell_epochs": 10,
+    "min_fallback_epochs": 8,
+    "recover_require_normal_state": true
+  },
+  "train658_audit_highlights": {
+    "d90_all_n_epochs": 8320080,
+    "d90_all_mae": 4.4656,
+    "d90_all_delta_vs_eeg1_raw": -0.0071,
+    "d90_all_coverage_pct": 98.4,
+    "d90_60_80_mae": 4.2772,
+    "ds15_60_80_mae": 5.3457,
+    "ds15_80_100_mae": 6.5053,
+    "both_healthy_ch1_pct": 98.794,
+    "both_healthy_fallback_to_ch2_per_hr": 0.0,
+    "ch1_outage_ds15_coverage_pct": 93.91,
+    "ch1_outage_ds15_49_coverage_pct": 98.3,
+    "ch1_outage_ds15_49_mae_vs_eeg1_raw": [10.988, 15.287],
+    "injection_38cases_s1_coverage_pct": 98.5,
+    "injection_38cases_s1_fault_mae_vs_eeg1_raw": [3.048, 6.381],
+    "injection_38cases_s1_takeover_rate_pct": 99.7,
+    "injection_38cases_s1_takeover_med_lat_s": 1.75,
+    "injection_38cases_s1_return_rate_pct": 100.0,
+    "injection_38cases_s1_return_med_lat_s": 8.25,
+    "injection_38cases_s2_double_outage_invalid_pct": 100.0
+  }
+}

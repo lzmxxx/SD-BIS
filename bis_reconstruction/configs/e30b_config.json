@@ -1,0 +1,118 @@
+{
+  "stage": "E30-B",
+  "status": "candidate_locked_pending_user_confirmation_for_E30C",
+  "variant_name": "B5_Proposed_E30B",
+  "frozen_bis_core_refs": {
+    "e11_config": "bis_reconstruction/configs/e11_config.json",
+    "e28_config": "bis_reconstruction/configs/e28_config.json",
+    "locked_pipeline_v2": "bis_reconstruction/configs/locked_pipeline_v2.json"
+  },
+  "invariants": {
+    "single_channel_isolation": true,
+    "bitwise_channel_swap_symmetry": true,
+    "bis_core_modified": false,
+    "val_and_blind_touched": false,
+    "calibration_split": "train_658_only"
+  },
+  "b5_sqi": {
+    "variant_name": "B5_Proposed_E30B",
+    "dead_std_min_uv": 0.45,
+    "open_lead_std_uv": 1.9,
+    "open_lead_lf_max": 0.25,
+    "open_lead_se_min": 0.82,
+    "open_lead_line_min": 0.28,
+    "open_lead_hf_min": 0.28,
+    "repeat_frac_hard_max": 0.35,
+    "raw_dc_abs_hard_max_uv": 2500.0,
+    "ptp_hard_max_uv": 600.0,
+    "absdiff_p99_hard_max_uv": 120.0,
+    "hf_47_63_hard_max": 0.3,
+    "line50_60_hard_max": 0.26,
+    "dc_step_hard_max_uv": 220.0,
+    "phys_sup_bsr_min": 5.0,
+    "phys_sup_std_min_uv": 0.5,
+    "phys_sup_std_max_uv": 5.0,
+    "phys_sup_lf_min": 0.3,
+    "phys_sup_se_max": 0.78,
+    "phys_sup_hf_max": 0.2,
+    "phys_sup_line_max": 0.2,
+    "phys_sup_ptp_max_uv": 220.0,
+    "phys_sup_ad_max_uv": 42.0,
+    "pulse_absdiff_p99_uv": 34.0,
+    "pulse_kurtosis_min": 14.0,
+    "pulse_crest_min": 10.0,
+    "pulse_ptp_min_uv": 120.0,
+    "pulse_bsr_slew_uv": 48.0,
+    "pulse_bsr_ptp_uv": 240.0,
+    "pulse_spacing_min_epochs": 2,
+    "pulse_spacing_max_epochs": 16,
+    "pulse_max_hold_epochs": 12,
+    "pulse_early_exit_clean_epochs": 4,
+    "pulse_quiet_ptp_max_uv": 190.0,
+    "pulse_quiet_ad_max_uv": 28.0,
+    "pulse_quiet_hf_max": 0.14,
+    "pulse_quiet_line_max": 0.12,
+    "lf_drift_frac_max": 0.92,
+    "lf_drift_ptp_uv": 175.0,
+    "crest_ptp_std_max": 14.5,
+    "ptp_min_for_crest_uv": 160.0,
+    "dc_step_trans_uv": 78.0,
+    "sustained_vhigh_std_uv": 95.0,
+    "sustained_std_win_epochs": 12,
+    "hf_trans_min": 0.14,
+    "line_trans_min": 0.12,
+    "acute_ptp_uv": 280.0,
+    "acute_absdiff_p99_uv": 50.0,
+    "hf_ramp": [
+      0.055,
+      0.24,
+      42.0
+    ],
+    "line_ramp": [
+      0.05,
+      0.25,
+      38.0
+    ],
+    "spike_ramp": [
+      30.0,
+      90.0,
+      34.0
+    ],
+    "ptp_ramp": [
+      210.0,
+      520.0,
+      34.0
+    ],
+    "dc_step_ramp": [
+      40.0,
+      100.0,
+      32.0
+    ],
+    "kurt_ramp": [
+      11.5,
+      26.0,
+      20.0
+    ],
+    "repeat_ramp": [
+      0.08,
+      0.35,
+      45.0
+    ],
+    "dc_abs_ramp": [
+      1200.0,
+      2500.0,
+      30.0
+    ],
+    "pulse_soft_penalty": 28.0,
+    "drift_soft_penalty": 36.0,
+    "q_ema_tau_down_sec": 2.0,
+    "q_ema_tau_up_sec": 2.5,
+    "warmup_sec": 15.0,
+    "gate_enter": 70.0,
+    "gate_exit": 58.0,
+    "clean_recover_epochs": 4,
+    "clean_recover_q_floor": 75.0,
+    "transient_switches_outage": false,
+    "drift_switches_outage": false
+  }
+}

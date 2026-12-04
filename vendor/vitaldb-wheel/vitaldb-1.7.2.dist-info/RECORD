@@ -1,0 +1,11 @@
+vitaldb/__init__.py,sha256=UYJ3KQ2Ze2UXLcIO-uxpGtrezFB7dVzp1sWz9_sthtE,103353
+vitaldb/__main__.py,sha256=87Q4Z0Bc7a72aa0NESR_3w5DNgSNwpts8pVRHCLq2fI,906
+vitaldb/api.py,sha256=nmUqAzI5dZG9d9FeMgrloQ2dCYwAHbVGbqAxL8gSpBc,5625
+vitaldb/dataset.py,sha256=hkuidApxDuydHkyvm3VLPh7WncL9blVtmvTGrZjVz7U,8268
+vitaldb/mcp_server.py,sha256=wx-miA5DQzUwm9-2vHjyrR31PymzToRdl89qau0324Y,8811
+vitaldb/utils.py,sha256=sOiLE2XI2aiIFBI8mltaXTxpalxIScfbPr2kdsxxNOM,118991
+vitaldb-1.7.2.dist-info/METADATA,sha256=MyJrYgkJd7nHIPF6eOOjTo_jlOUE0VHR8oywSAoGZ-Q,456
+vitaldb-1.7.2.dist-info/WHEEL,sha256=mffPy8wBnZQn2VnJUU5jE99KsxaSfiyMHV9Yt0aLVxs,87
+vitaldb-1.7.2.dist-info/entry_points.txt,sha256=ma7B_wLoQEg218PnVy8gkFfVt9sHH-Pw0MdeEy1stVY,50
+vitaldb-1.7.2.dist-info/licenses/LICENSE,sha256=h_p8qyePNkMbAgB4B_dsGwtNhTR3fSM38fGQIpTuodI,1085
+vitaldb-1.7.2.dist-info/RECORD,,

@@ -1,0 +1,71 @@
+{
+  "version": "2026-11-13-e11",
+  "data": {
+    "cache_dir": "LOCAL_CACHE/research_bis_v2",
+    "manifest_path": "LOCAL_CACHE/research_bis_v2/manifest.json",
+    "nas_clinical_csv": "\\\\192.168.1.103\\204\\VitalDB数据集\\vitaldb-1.0.0\\vitaldb-a-high-fidelity-multi-parameter-vital-signs-database-in-surgical-patients-1.0.0\\clinical_data.csv",
+    "historical_observed_test_note": "143-case test split was observed in E7 and MUST NOT be used for model selection or treated as untouched future blind test. E20 will lock a brand-new subject-disjoint cohort from NAS."
+  },
+  "connor_2022_original": {
+    "evidence_level": "A",
+    "source": "Connor CW (2022), Anesth Analg 135(4):855-864, Table 1",
+    "fs": 128,
+    "stride_sec": 0.5,
+    "sedation_scurve": {
+      "Eo": 104.4,
+      "Emax": 49.4,
+      "x50": -13.9,
+      "xwidth": 5.29
+    },
+    "general_piecewise_left": {
+      "xp": [-60.89, -30.0],
+      "yp": [-40.0, 43.1]
+    },
+    "general_scurve_right": {
+      "Eo": 61.3,
+      "Emax": 72.6,
+      "x50": -24.0,
+      "xwidth": 3.55,
+      "threshold_c2": -30.0
+    },
+    "bsr_score_piecewise": {
+      "xp": [0.0, 100.0],
+      "yp": [50.0, 0.0]
+    },
+    "general_weight_piecewise": {
+      "xp": [0.0, 5.0],
+      "yp": [0.5, 1.0]
+    },
+    "bsr_weight_piecewise": {
+      "xp": [10.0, 50.0],
+      "yp": [0.0, 1.0]
+    },
+    "final_compression_piecewise": {
+      "xp": [-40.0, 10.0, 97.0, 110.0],
+      "yp": [0.0, 10.0, 97.0, 100.0]
+    }
+  },
+  "empirical_reference_e6_3": {
+    "evidence_level": "C",
+    "source": "Local train fit E6-3 (stage2_results.json)",
+    "x50_sed": -12.56031261573585,
+    "w_sed": 15.0,
+    "x50_gen": -19.54405923802355,
+    "w_gen": 5.383394305160548,
+    "bsr_lo": 0.0
+  },
+  "empirical_reference_e9": {
+    "evidence_level": "C",
+    "source": "E9 nonlinear BSR sweep",
+    "k_robust": 1.0,
+    "k_hq": 2.0,
+    "bsr_cap": 50.0
+  },
+  "evaluation": {
+    "bootstrap_resamples": 2000,
+    "bootstrap_seed": 20261113,
+    "bis_bins": [[0, 20], [20, 40], [40, 60], [60, 80], [80, 100]],
+    "light_fine_bins": [[60, 65], [65, 70], [70, 75], [75, 80]],
+    "bsr_bins": ["bsr == 0", "0 < bsr <= 2", "2 < bsr <= 5", "5 < bsr <= 15", "15 < bsr <= 50", "bsr > 50"]
+  }
+}
